@@ -33,7 +33,7 @@ Step 7: Display each character along with its corresponding Huffman code.
 
 ## Program
 
-```
+```PYTHON
 
 input_string = "huffman coding" 
 
